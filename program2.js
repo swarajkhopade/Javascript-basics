@@ -1,6 +1,6 @@
 ////////////////////////////////////////////////////////////
 //
-// File Name   : Program3.js
+// File Name   : Program2.js
 // Description : Print Jay Ganesh 5 times using for loop
 // Author      : Swaraj Bharat Khopade
 // Date        : 10/12/2026

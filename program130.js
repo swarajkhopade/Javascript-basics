@@ -1,6 +1,6 @@
 ////////////////////////////////////////////////////////////
 //
-// File Name   : Program1.js
+// File Name   : Program130.js
 // Description : Used to print Jay Ganesh 1 times
 // Author      : Swaraj Bharat Khopade
 // Date        : 10/12/2026

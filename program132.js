@@ -1,5 +1,5 @@
 rno = 11;
-sname = "swaraj dada"; 
+sname = "Swaraj"; 
 age = 19;
 marks = 100.55
 
